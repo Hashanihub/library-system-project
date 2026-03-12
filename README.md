@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ESSSL Library Management System
 
 ## Quick Start
@@ -19,3 +20,7 @@ npm start
 
 ### Login Credentials
 - Librarian: librarian@esssl.edu / admin123
+=======
+# librarysystem
+esssl-library-system
+>>>>>>> 776f0ea636f6848d1e7da8a339e599ff967375b5
